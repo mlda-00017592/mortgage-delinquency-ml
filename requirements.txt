@@ -1,0 +1,14 @@
+# Runtime dependencies (used by Streamlit Community Cloud and by `pip install -r requirements.txt`).
+# Exact, fully-locked versions of every transitive dependency are in uv.lock.
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+matplotlib==3.11.2
+seaborn==0.13.2
+plotly==7.2.0
+pyarrow==26.0.1
+openpyxl==3.1.5
+joblib==1.6.0
+streamlit==1.68.0
