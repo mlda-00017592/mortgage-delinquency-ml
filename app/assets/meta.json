@@ -1,0 +1,68 @@
+{
+  "final_model": "LightGBM",
+  "thresholds": {
+    "Logistic Regression": 0.8364055153432793,
+    "Random Forest": 0.06444830689135787,
+    "LightGBM": 0.7577991434828437,
+    "Dummy (prior)": 0.5
+  },
+  "test_prevalence": 0.0175,
+  "features": {
+    "numeric": [
+      "fico",
+      "ltv",
+      "cltv",
+      "dti",
+      "mi_pct",
+      "orig_rate",
+      "sato",
+      "log_upb",
+      "orig_term",
+      "num_borrowers",
+      "num_units",
+      "risk_layers"
+    ],
+    "binary": [
+      "first_time_homebuyer_y",
+      "second_lien",
+      "in_msa",
+      "super_conforming_y",
+      "dti_missing",
+      "fico_missing",
+      "high_ltv_no_mi"
+    ],
+    "categorical": [
+      "occupancy",
+      "channel",
+      "property_type",
+      "loan_purpose",
+      "state",
+      "special_program",
+      "valuation_method",
+      "seller_name"
+    ]
+  },
+  "split": {
+    "rows": {
+      "train (2021Q1-2022Q2)": "75000",
+      "validation (2022Q3-Q4)": "25000",
+      "test (2023)": "50000"
+    },
+    "positives": {
+      "train (2021Q1-2022Q2)": "887",
+      "validation (2022Q3-Q4)": "467",
+      "test (2023)": "875"
+    },
+    "positive rate": {
+      "train (2021Q1-2022Q2)": "1.18%",
+      "validation (2022Q3-Q4)": "1.87%",
+      "test (2023)": "1.75%"
+    }
+  },
+  "pmms_latest": {
+    "ym": 202611.0,
+    "pmms_30y": 7.195,
+    "pmms_15y": 6.555
+  },
+  "calibration_method": "sigmoid"
+}
