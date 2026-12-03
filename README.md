@@ -11,7 +11,7 @@ disposition) within 24 months of its first payment**, using only information ava
 * **Models:** Logistic Regression, Random Forest, monotone-constrained LightGBM (final, with sigmoid calibration) (tuned with `RandomizedSearchCV` on a predefined validation fold), plus a dummy baseline.
 * **Metrics:** PR-AUC (primary), ROC-AUC, KS, Brier, TPR/TNR/precision/F1 at a validation-chosen threshold, capture in the riskiest 10 %.
 
-**Live app:** _add your Streamlit Community Cloud link here_
+**Live app:** https://mortgage-delinquency-ml-vaffsdyhklyezantrgvthm.streamlit.app/ 
 
 ## Repository structure
 ```
